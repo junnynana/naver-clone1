@@ -1,38 +1,239 @@
-.App {
-  text-align: center;
+.naver-header {
+  background-color: #f4f6f8;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.naver-header__contents{
+  background-color: #3f63bf;
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 0;
+  padding: 0.2rem 9rem 0.2rem 10rem;
 }
 
-.App-link {
-  color: #61dafb;
+.naver-header__contents__news {
+  color:#f4f6f8;
+  padding: 5px 7px 7px 7px;
+  font-size: 1.5rem;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.to-home {
+  padding-right: 4px;
+  font-size:1.6rem;
+  font-weight: bold;
+}
+
+.naver-header__contents__other {
+  color: rgba(244, 246, 248, 0.5);
+  padding: 13px 7px 3px 2px ;
+  font-size: 1rem;
+}
+
+.login-bt {
+  margin-left: 40rem;
+}
+
+.service-bt,
+.search-bt {
+  padding-top: 5px;
+  padding-left: 9px;
+}
+
+.naver-header__categories {
+  background-color: #FFFFFF;
+  display: flex;
+  border-bottom: 1px solid #ddd;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+  margin-top: 0;
+  padding-left: 9.5rem;
+  padding-bottom: 0.5rem;
+}
+
+.categories-component {
+  color: #000000;
+  padding-top: 0.5rem;
+  padding-left: 1rem;
+  font-weight: bold;
+}
+
+.naver-container {
+  background-color: #FFFFFF;
+  padding-top: 1.2rem;
+}
+
+
+.container-second__contents {
+  display: flex;
+  text-align: right;
+  margin-left: 10.5rem;
+}
+
+.news-date {
+  color:#000000;
+  font-weight: bold;
+}
+
+.naver-container__contents__list {
+  margin-left: 46rem;
+}
+
+.naver-container__contents__comp {
+  color: #555555;
+  margin-right: 0.8rem;
+}
+
+.area-divide {
+  margin-left: 10.5rem;
+  margin-right: 10.5rem;
+}
+
+.container-rank__tit {
+  display: flex;
+}
+
+.title-rankNews {
+  margin-top: 1.4rem;
+  margin-left: 10.4rem;
+  font-size: 2rem;
+}
+
+.title-rankNews__highlight {
+  color: #3f63bf;
+}
+
+.wh-news {
+  margin-top: 2rem;
+  margin-left: 12rem;
+  padding-right: 1.2rem;
+  font-size: 1.2rem;
+}
+
+.view-news {
+  margin-right: 1rem;
+}
+
+.comment-news {
+  margin-left: 1rem;
+}
+
+.clt-info {
+  margin-top: 2rem;
+  margin-left: 18rem;
+}
+
+.clt-info__bt {
+  border: none;
+  background: none;  
+}
+
+.clt-txt {
+  color: #aaa;
+  font-size: 1rem;
+}
+
+.clt-img {
+  background-image: url(../public/mark-icon.png);
+  margin-left: 0.5rem;
+  width: 50px;
+}
+
+.rank-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: 8rem;
+}
+
+.container-rank__area {
+  border-radius: 12px;       
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  margin-top: 1.5rem;
+  margin-left: 3rem;
+  width: 320px;
+  height: 545px;
+}
+
+.rank-area__header {
+  background-color: #f0f0f2;
+  border-radius: 12px 12px 0 0;
+  padding-top: 10px;
+  height: 40px;
+}
+
+.rank-area__header__title {
+  padding-left: 20px;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.rank-area__header__move {
+  color: #aaa;
+  padding-left: 180px;
+  font-size: 1.2rem;
+}
+
+.rank-area__list {
+  font-size: 1.5em; 
+  font-weight: bold; 
+  content: counter(list-item) "";
+}
+
+.rank-area__list li::marker {
+  content: counter(list-item) " "; 
+}
+
+.rank-area__list__comp {
+  padding-top: 2px;
+}
+
+.news-title__data {
+  color: #000000;
+  font-weight: 300;
+  font-size: 0.9rem;
+}
+
+.news-img__data {
+  background-image: url(../public/news-screen01.png);
+  background-repeat: no-repeat;
+  margin-top: 10px;
+  width: 50px;
+  height: 40px;
+}
+
+.news-time__data{
+  padding-top: 0;
+  font-size: 0.7rem;
+}
+
+.footer-divide {
+  background-color: #aaa; 
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
+  border: none;
+  margin-top: 3rem;
+  height: 1px;
+}
+
+.naver-footer {
+  background-color: #f0f0f0; 
+  margin-top: 4rem;
+  padding-top: 2rem;
+  padding-left: 10.5rem;
+}
+
+.naver-footer__contents {
+  display: flex;
+  padding-right: 1rem;
+  font-size: 0.8rem;
+}
+
+.copyright-txt {
+  color: #555555;
+  padding-top: 8px;
+  font-size: 0.6rem;
+}
+
+.naver-txt {
+  background-image: url(../public/naver-txt.png);
+  background-color: none;
+  width: 170px;
+  height: 60px;
 }
